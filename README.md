@@ -1,5 +1,5 @@
 # coffee-analysis
-Shuyan updated 13th Aug
+13th Aug updated, Shuyan
 ## Description
 
 ## Pre-requisites
